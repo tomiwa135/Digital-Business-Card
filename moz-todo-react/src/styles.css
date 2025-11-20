@@ -12,14 +12,18 @@ body {
 
 .border {
     width: 317px;
-    height: 780px;
+    height: 790px;
     align-items: center;
     top: 44px;
     left: 116px;
     border: 1px solid #D1D5DB;
     box-shadow: 0px 4px 4px 0px #00000040;
+    background: #38416e;
 
+}
 
+.head {
+    margin: 0px auto;
 }
 
 .profile-picture {
@@ -36,7 +40,7 @@ body {
     height: 399px;
     top: 361px;
     left: 116px;
-    background: #1A1B21;
+    
 }
 
 .heading {
@@ -51,6 +55,9 @@ body {
     letter-spacing: 0%;
     text-align: center;
     color: #FFFFFF;
+    margin-left: 50px;
+    justify-content: center;
+    justify-items: center;
 }
 
 .subheading {
@@ -67,6 +74,7 @@ body {
     color: #F3BF99;
     margin-top: 30px;
     align-items: center;
+    margin-left: 50px;
 }
 
 .section-container a {
@@ -119,9 +127,24 @@ body {
     height: 201px;
     top: 535px;
     left: 152px;
+    padding: 0px 30px;
 
 }
 
 .section-container span {
     align-items: center;
+}
+
+.email {
+    margin-left: 10%;
+}
+
+.buttons {
+    display: flex;
+}
+
+.mywebsite {
+    color: red;
+    text-align: center;
+    margin: 2px 100px;
 }
